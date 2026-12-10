@@ -4,6 +4,7 @@
   transition-duration: 0.3s;
 }
 .imagesContainer:hover {
+  border-radius: 100%;
   transition-duration: 0.3s;
   height: 500px;
   overflow-y: auto;
