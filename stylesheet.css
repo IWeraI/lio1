@@ -7,5 +7,5 @@
   transition-duration: 0.3s;
   height: 500px;
   overflow-y: auto;
-  background-image: background: radial-gradient(circle, #FFFFFF 0%, #FFD200 40%, #F7971E 100%);
+  background: radial-gradient(circle, #FFFFFF 0%, #FFD200 40%, #F7971E 100%);
 }
