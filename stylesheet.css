@@ -1,10 +1,10 @@
 .imagesContainer {
-  height: 100px;
+  height: 200px;
   overflow-y: hidden;
   transition-duration: 0.3s;
 }
 .imagesContainer:hover {
   transition-duration: 0.3s;
   height: 300px;
-  overflow-y: scroll;
+  overflow-y: auto;
 }
